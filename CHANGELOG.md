@@ -2,6 +2,10 @@
 
 This file lists the changes of each version. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+- Job 4 "Where + mark": check a prediction pack against the app (`references/where-and-mark.md`).
+
 ## [0.1.0] - 2026-10-24
 
 The first public version.

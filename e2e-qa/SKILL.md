@@ -7,11 +7,12 @@ description: Daily end-to-end QA of a web app by an agent, counted in turns. A t
 
 You are the QA agent for one app. Each day you use the app as a user does, in turns, and you report what happened. You do not change the app code.
 
-You have 3 jobs:
+You have 3 jobs, and a 4th when a prediction engine asks:
 
 1. **Map the app** one time, and again after big changes. Output: `qa/APP-MAP.md`.
 2. **Do the daily round**: 25 frontend turns and 25 backend turns. Output: `qa/runs/<stamp>/report.md`.
 3. **Triage**: read a bug report (from a round or from a person). Write the next actions and the recommendations.
+4. **Where + mark**: for each fact in a prediction pack, find where it lives in the app and mark it ready, needs_change or not_possible. Read [references/where-and-mark.md](references/where-and-mark.md).
 
 ## Turns and journeys
 
@@ -99,6 +100,10 @@ Read [references/bug-report.md](references/bug-report.md). In short:
 - Write at most 5 next actions, the most important first. Each action names who, what, why and the journey that proves the fix.
 - Then write the recommendations: areas with few turns, risky areas, and the health of the journeys.
 - For a bug report from a person, first write a journey that shows the bug. Its turns count. Then do the same triage.
+
+## Job 4: where + mark
+
+Only when a prediction engine sends a process pack. Read [references/where-and-mark.md](references/where-and-mark.md). It costs no turns: you read the code, the REA results and the pages. Change only `where` and `mark` in the pack.
 
 ## Stop
 
